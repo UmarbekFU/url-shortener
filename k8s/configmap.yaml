@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: url-shortener
+  labels:
+    app.kubernetes.io/part-of: url-shortener
+data:
+  DATABASE_URL: "postgres://postgres:postgres@postgres:5432/urlshortener?sslmode=disable"
+  REDIS_URL: "redis://redis:6379"
+  SHORTENER_SERVICE_URL: "http://shortener:8080"

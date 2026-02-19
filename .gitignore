@@ -1,0 +1,23 @@
+# Go
+services/shortener/shortener
+*.exe
+
+# Rust
+services/redirect/target/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
